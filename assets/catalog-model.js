@@ -28,7 +28,7 @@ export function keywordVocabulary(glossary) {
     terms.get(zh).originals.push(original);
   }
   const sorted=[...terms.values()].sort((a,b)=>a.zh.localeCompare(b.zh,'zh-CN'));
-  return [featuredKeyword,...sorted];
+  return sorted;
 }
 
 export function resolveKeywordIds(glossary,selected) {

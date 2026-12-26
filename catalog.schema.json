@@ -1,13 +1,13 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://magicrelic.github.io/agentcity-literature/catalog.schema.json",
+  "$id": "https://magicrelic.github.io/agentcity-literature-archive/catalog.schema.json",
   "title": "AgentCity 文献主数据",
   "description": "文献主数据。",
   "type": "object",
   "additionalProperties": false,
   "properties": {
     "$schema": {
-      "const": "https://magicrelic.github.io/agentcity-literature/catalog.schema.json"
+      "const": "https://magicrelic.github.io/agentcity-literature-archive/catalog.schema.json"
     },
     "schemaVersion": {
       "const": 5,

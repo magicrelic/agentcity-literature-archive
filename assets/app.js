@@ -1,4 +1,4 @@
-import { catalogView, featuredKeyword, filterPapers, normalize, publicationKinds, resolveTopicIds, resolveKeywordIds } from './catalog-model.js?v=1f1698f8de45667270e36b3c864a9dfa810f71176a53c1564d70319396c8c9f2';
+import { catalogView, featuredKeyword, filterPapers, normalize, publicationKinds, resolveTopicIds, resolveKeywordIds } from './catalog-model.js?v=6c0b0f19d866c95fdc2fbef4ac0d8e8eda4465830b43ee49d850c87aa17c1a94';
 
 async function start() {
   const $ = id => document.getElementById(id);
